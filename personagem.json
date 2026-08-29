@@ -1,0 +1,9 @@
+{
+    "nome": "Bran",
+    "classe": "Guerreiro",
+    "nivel": 7,
+    "vida": 90,
+    "ataque": 7,
+    "defesa": 6,
+    "arma": "Espada"
+}
